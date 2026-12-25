@@ -7648,7 +7648,6 @@ html[data-theme="light"] .intro-enter:focus-visible { outline-color: #4f6d05; }
     <nav class="nav-links" aria-label="Main sections">
       <a href="games.html" data-nav="games">Games</a>
       <a href="videos.html" data-nav="videos">Videos</a>
-      <a href="live.html" data-nav="live">Live <em>BETA</em></a>
     </nav>
     <div class="lang-switch" role="group" aria-label="Language / Bahasa">
       <button type="button" data-lang="en" class="on" aria-pressed="true">EN</button>
@@ -7681,8 +7680,6 @@ html[data-theme="light"] .intro-enter:focus-visible { outline-color: #4f6d05; }
       <p class="mm-side-head">Games</p>
       <a href="sorter.html">Song Sorter</a>
       <a href="oshi-sorter.html">Oshi Sorter</a>
-      <p class="mm-side-head">Live</p>
-      <a href="live.html">Live <em>BETA</em></a>
       <p class="mm-side-head">Videos</p>
       <a href="videos.html">All videos</a>
       <p class="mm-side-head">KLP48 Official Directory</p>
@@ -8081,7 +8078,6 @@ html[data-theme="light"] .intro-enter:focus-visible { outline-color: #4f6d05; }
           <div class="foot-group">
             <a href="sorter.html">Song Sorter</a>
             <a href="oshi-sorter.html">Oshi Sorter</a>
-            <a href="live.html">Live (BETA)</a>
           </div>
         </div>
       </div>
@@ -11759,9 +11755,8 @@ function applyStatic() {
   });
   const sideHeads = $$('#mobileMenu .mm-side-head');
   if (sideHeads[0]) sideHeads[0].textContent = t('nav.games');
-  if (sideHeads[1]) sideHeads[1].textContent = t('nav.live');
-  if (sideHeads[2]) sideHeads[2].textContent = t('nav.videos');
-  if (sideHeads[3]) sideHeads[3].textContent = t('mm.directory');
+  if (sideHeads[1]) sideHeads[1].textContent = t('nav.videos');
+  if (sideHeads[2]) sideHeads[2].textContent = t('mm.directory');
 
   const gamesLabel = $('#gamesBtn .games-label');
   if (gamesLabel) gamesLabel.textContent = t('nav.games');

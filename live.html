@@ -14053,10 +14053,14 @@ function initSchedule() {
   }
 
   const years = [...new Set(SCHEDULE.map((item) => item.date.slice(0, 4)))].sort();
+  const now = new Date();
+  const currentYear = String(now.getFullYear());
+  const currentMonth = `${currentYear}-${String(now.getMonth() + 1).padStart(2, '0')}`;
   const yearSel = $('#schedYear');
   if (yearSel) {
     yearSel.innerHTML = years.map((year) => `<option value="${year}">${year}</option>`).join('');
-    schedState.year = years[years.length - 1] || '';
+    schedState.year = years.includes(currentYear) ? currentYear : (years[years.length - 1] || '');
+    schedState.month = currentMonth;
     yearSel.value = schedState.year;
     yearSel.addEventListener('change', () => {
       schedState.year = yearSel.value;
